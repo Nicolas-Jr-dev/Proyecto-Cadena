@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/01/07 17:00:16.000.595,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/01/07 17:00:40.000.931,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/01/07 17:46:32.000.895,C:\Users\PC\Desktop\UAGRM\Prácticas\Program 1\Proyecto Cadena\UCCadena.pas=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/01/07 17:46:43.000.510,C:\Users\PC\Desktop\UAGRM\Prácticas\Program 1\Proyecto Cadena\UFPrincipal.pas=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/01/07 17:46:43.000.510,C:\Users\PC\Desktop\UAGRM\Prácticas\Program 1\Proyecto Cadena\UFPrincipal.dfm=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/01/07 17:46:48.000.887,C:\Users\PC\Desktop\UAGRM\Prácticas\Program 1\Proyecto Cadena\Cadena.dproj=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
